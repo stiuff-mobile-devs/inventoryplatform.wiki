@@ -1,13 +1,8 @@
 # 📚 Manual
 
-- [Usuário](#usuário)
-  - [Login](#login)
-  - [Cadastro](#cadastro)
-- [Departamentos](#departamentos)
-  - [Criar departamento](#criar-departamento)
-- [Inventário](#inventário)
-  - [Registrar item](#inserir-um-item)
-  - [Pesquisar e visualizar itens](#pesquisar-e-visualizar-itens)
+Bem-vindo ao manual de uso do nosso APP! Este guia foi elaborado para fornecer uma visão completa das funcionalidades e recursos disponíveis, com o objetivo de facilitar a sua experiência. Aqui, você encontrará informações detalhadas sobre como utilizar as principais ferramentas do sistema, desde o processo de login e cadastro até a gestão de inventários e departamentos.
+
+Este manual está dividido em seções intuitivas, abordando cada área do APP de maneira clara e objetiva, com ilustrações e instruções passo a passo. Se você está iniciando no APP ou precisa de ajuda para realizar alguma tarefa específica, este guia será o seu melhor companheiro.
 
 ---
 
