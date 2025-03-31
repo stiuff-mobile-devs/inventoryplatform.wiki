@@ -14,108 +14,62 @@ Este é um aplicativo web e mobile para o gerenciamento de inventário, desenvol
 - 🔍 **OCR**: Reconhecimento de texto através de imagem (Ideal para ler etiquetas e documentos).
 - 📡 **RFID**: Leitura de tags RFID para identificação automatizada de produtos.
 
+## 🚀 Tecnologias Utilizadas
 
-# 📚 Manual
+Este projeto foi desenvolvido com as seguintes tecnologias:
 
-- [Usuário](#🧑‍💻-usuário)
-  - [Login](#🔑-login)
-  - [Cadastro](#📝-cadastro)
-- [Departamentos](#🏢-departamentos)
-  - [Criar departamento](#✨-criar-departamento)
-- [Inventário](#📦-inventário)
-  - [Registrar item](#➕-inserir-um-item)
-  - [Pesquisar e visualizar itens](#🔍-pesquisar-e-visualizar-itens)
+- 🐦 **[Dart](https://dart.dev/)** - Linguagem de programação utilizada no desenvolvimento.
+- 📱 **[Flutter](https://flutter.dev/)** - Framework para desenvolvimento de aplicativos multiplataforma.
+- 🗃 **[Hive](https://docs.hivedb.dev/)** - Banco de dados NoSQL leve e rápido para Flutter.
+- 🎯 **[GetX](https://pub.dev/packages/get)** - Gerenciamento de estado e navegação simplificados.
 
----
+## 📌 Funcionalidades
 
-## 🧑‍💻 Usuário  
+- 📦 **Gerenciamento de inventário** de maneira rápida e eficiente.
+- 🔄 **Suporte para múltiplos métodos de captura de códigos**.
+- 📱 **Interface simples e responsiva** para dispositivos móveis e web.
 
-### 🔑 Login  
+## 📖 Manual do Usuário  
 
-Para acessar o aplicativo, você precisa ter uma conta previamente criada. Caso ainda não tenha uma, clique em **"Realize o seu cadastro"**, e você será redirecionado para a página de [cadastro](#📝-cadastro).  
+Para saber mais sobre o funcionamento da aplicação, acesse o manual completo:  
 
-Além do login tradicional, você também pode entrar utilizando uma conta do **Google**. Para isso, basta clicar em **"Login com Google"**, e seguir as instruções para autenticação.  
+📘 [Manual do Usuário](./Manual.md)
 
-<img src="./imgs/login.jpeg" width=200 alt="Tela de Login">  
 
----
+# 👥 Nossa Equipe
 
-### 📝 Cadastro  
+<div style="display: flex; flex-wrap: wrap; gap: 5px; justify-content: center;">
 
-Para criar uma nova conta, preencha os seguintes campos:  
+  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
+    <img src="https://lh3.googleusercontent.com/a-/ALV-UjUHxp2pfWALW22cKbaHye4mh1ISqIANEpBCuJ7RXyqMx_VHAZwH=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
+    <h3 style="margin: 10px 0 5px;">Cosme Faria Corrêa</h3>
+    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
+  </div>
+  
+  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
+    <img src="https://lh3.googleusercontent.com/a-/ALV-UjX8zXPIRNy2tAbiNkoYEq674Pa3_HVKWyCBBtCdhGXYXBKu6_px=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
+    <h3 style="margin: 10px 0 5px;">João Pedro Fontinele</h3>
+    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
+  </div>
 
-- **Nome**  
-- **E-mail** (válido e acessível)  
-- **Senha** (crie uma senha segura)  
+  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
+    <img src="https://lh3.googleusercontent.com/a-/ALV-UjVFdTa3UtZX1l9qsjBQ-jVB-fnyWr2lk-bxZMx_YA2kH8wiYx6i=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
+    <h3 style="margin: 10px 0 5px;">Carina Alves de Lima Lanchine</h3>
+    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
+  </div>
 
-Após inserir as informações e confirmar a senha, sua conta será criada com sucesso. O aplicativo então redirecionará você automaticamente para a tela de **login**, onde poderá acessar o sistema com os dados cadastrados.
+  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
+    <img src="https://avatars.githubusercontent.com/u/117497966?v=4" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
+    <h3 style="margin: 10px 0 5px;">Deyweson Almeida</h3>
+    <p style="font-size: 14px;">Estudante de Sistemas de Computação pela UFF e atualmente estagiário na STI UFF - Superintendência de Tecnologia da Informação onde estou aprofundando meus conhecimentos em desenvolvimento mobile com Dart e Flutter.</p>
+  </div>
 
-<img src="./imgs/cadastro.jpeg" width=200 alt="Tela de Cadastro">  
+  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
+    <img src="https://lh3.googleusercontent.com/a-/ALV-UjW7znNxYChVtnoXF903cs5ftsk4B947INeqerzOAOaAsuabWCqC=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
+    <h3 style="margin: 10px 0 5px;">Rafael Alves Damião da Rocha Neiva</h3>
+    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
+  </div>
+</div>
 
----
 
-## 🏢 Departamentos  
 
-### ✨ Criar Departamento  
-
-Para criar um novo departamento, siga os passos abaixo:  
-
-1. Na **tela inicial**, clique no botão **"Criar um novo Departamento"** dentro das **ações rápidas**.  
-2. Você será redirecionado para a página de criação de departamentos.  
-3. Preencha os seguintes campos:  
-   - **Título** (obrigatório)  
-   - **Descrição** (opcional)  
-   - **Imagem** (opcional, usada como banner do departamento)  
-4. Após inserir as informações desejadas, confirme a criação.  
-
-<div>
-<img src="./imgs/tela-inicial.jpeg" width=200 alt="Tela Inicial">
-<img src="./imgs/criar-departamento.jpeg" width=200 alt="Tela de Criação de Departamento">
-</div>  
-
----
-
-## 📦 Inventário  
-
-Na **tela inicial**, selecione o **departamento** desejado. Após abrir o departamento, clique na **aba de navegação** e selecione a opção **"Inventories"**.  
-
-Na tela de inventários, você poderá:  
-- 🔍 **Pesquisar** itens  
-- 👀 **Visualizar** detalhes de um item  
-- ➕ **Criar** novos inventários  
-- ✏️ **Editar** itens existentes  
-- 🗑️ **Excluir** itens  
-
-<img src="./imgs/inventario-sem-item.jpeg" width=200 alt="Tela de Inventário sem itens">  
-
----
-
-### ➕ Inserir um item  
-
-Para adicionar um novo item ao inventário:  
-
-1. Clique no botão **"+ Adicionar Inventário"**.  
-2. Você será redirecionado para a página de criação.  
-3. Preencha os seguintes campos:  
-   - **Título** (obrigatório)  
-   - **Descrição** (opcional)  
-   - **Número de revisão** (obrigatório)  
-4. Após preencher os dados, clique em **"Salvar"** para concluir a criação.  
-
-<div>
-<img src="./imgs/inventario-sem-item.jpeg" width=200 alt="Inventário sem itens">
-<img src="./imgs/criar-novo-item-inventario.jpeg" width=200 alt="Tela de criação de item">
-<img src="./imgs/inventario-com-item.jpeg" width=200 alt="Inventário com itens">
-</div>  
-
----
-
-### 🔍 Pesquisar e visualizar itens  
-
-- **Pesquisar**: Use a barra de pesquisa para encontrar itens pelo **título**.  
-- **Visualizar detalhes**: Clique em um item para abrir um modal com suas informações completas.  
-
-<div>
-<img src="./imgs/inventario-com-item.jpeg" width=200 alt="Inventário com itens">
-<img src="./imgs/detalhes-item-inventario.jpeg" width=200 alt="Detalhes do item">
-</div>  
