@@ -38,38 +38,7 @@ Para saber mais sobre o funcionamento da aplicação, acesse o manual completo:
 
 # 👥 Nossa Equipe
 
-<div style="display: flex; flex-wrap: wrap; gap: 5px; justify-content: center;">
-
-  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
-    <img src="https://lh3.googleusercontent.com/a-/ALV-UjUHxp2pfWALW22cKbaHye4mh1ISqIANEpBCuJ7RXyqMx_VHAZwH=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
-    <h3 style="margin: 10px 0 5px;">Cosme Faria Corrêa</h3>
-    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
-  </div>
-  
-  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
-    <img src="https://lh3.googleusercontent.com/a-/ALV-UjX8zXPIRNy2tAbiNkoYEq674Pa3_HVKWyCBBtCdhGXYXBKu6_px=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
-    <h3 style="margin: 10px 0 5px;">João Pedro Fontinele</h3>
-    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
-  </div>
-
-  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
-    <img src="https://lh3.googleusercontent.com/a-/ALV-UjVFdTa3UtZX1l9qsjBQ-jVB-fnyWr2lk-bxZMx_YA2kH8wiYx6i=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
-    <h3 style="margin: 10px 0 5px;">Carina Alves de Lima Lanchine</h3>
-    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
-  </div>
-
-  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
-    <img src="https://avatars.githubusercontent.com/u/117497966?v=4" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
-    <h3 style="margin: 10px 0 5px;">Deyweson Almeida</h3>
-    <p style="font-size: 14px;">Estudante de Sistemas de Computação pela UFF e atualmente estagiário na STI UFF - Superintendência de Tecnologia da Informação onde estou aprofundando meus conhecimentos em desenvolvimento mobile com Dart e Flutter.</p>
-  </div>
-
-  <div style="border: 2px solid #ddd; padding: 15px; border-radius: 10px; text-align: center; width: 200px;">
-    <img src="https://lh3.googleusercontent.com/a-/ALV-UjW7znNxYChVtnoXF903cs5ftsk4B947INeqerzOAOaAsuabWCqC=s88-w88-h88-c-k-no" width="100" style="border-radius: 50%; border: 2px solid #ccc;">
-    <h3 style="margin: 10px 0 5px;">Rafael Alves Damião da Rocha Neiva</h3>
-    <p style="font-size: 14px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. Donec tellus dui, vehicula at metus nec, venenatis ornare arcu. Etiam eleifend posuere mauris nec aliquam.</p>
-  </div>
-</div>
-
-
-
+| <img src="https://lh3.googleusercontent.com/a-/ALV-UjUHxp2pfWALW22cKbaHye4mh1ISqIANEpBCuJ7RXyqMx_VHAZwH=s88-w88-h88-c-k-no" width="80" align="center"> | <img src="https://lh3.googleusercontent.com/a-/ALV-UjX8zXPIRNy2tAbiNkoYEq674Pa3_HVKWyCBBtCdhGXYXBKu6_px=s88-w88-h88-c-k-no" width="80" align="center"> | <img src="https://lh3.googleusercontent.com/a-/ALV-UjVFdTa3UtZX1l9qsjBQ-jVB-fnyWr2lk-bxZMx_YA2kH8wiYx6i=s88-w88-h88-c-k-no" width="80" align="center"> | <img src="https://avatars.githubusercontent.com/u/117497966?v=4" width="80" align="center"> | <img src="https://lh3.googleusercontent.com/a-/ALV-UjW7znNxYChVtnoXF903cs5ftsk4B947INeqerzOAOaAsuabWCqC=s88-w88-h88-c-k-no" width="80" align="center"> |
+|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
+| **Cosme Faria Corrêa**  | **João Pedro Fontinele**  | **Carina Alves de Lima Lanchine**  | **Deyweson Almeida**  | **Rafael Alves Damião da Rocha Neiva**  |
+| Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. | Estudante de Sistemas de Computação pela UFF e atualmente estagiário na STI UFF - Superintendência de Tecnologia da Informação onde estou aprofundando meus conhecimentos em desenvolvimento mobile com Dart e Flutter. | Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse mattis erat nec ornare condimentum. |
