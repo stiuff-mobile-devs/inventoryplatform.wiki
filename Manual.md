@@ -1,20 +1,21 @@
 # 📚 Manual
 
-- [Usuário](#🧑‍💻-usuário)
-  - [Login](#🔑-login)
-  - [Cadastro](#📝-cadastro)
-- [Departamentos](#🏢-departamentos)
-  - [Criar departamento](#✨-criar-departamento)
-- [Inventário](#📦-inventário)
-  - [Registrar item](#➕-inserir-um-item)
-  - [Pesquisar e visualizar itens](#🔍-pesquisar-e-visualizar-itens)
+- [Usuário](#usuário)
+  - [Login](#login)
+  - [Cadastro](#cadastro)
+- [Departamentos](#departamentos)
+  - [Criar departamento](#criar-departamento)
+- [Inventário](#inventário)
+  - [Registrar item](#inserir-um-item)
+  - [Pesquisar e visualizar itens](#pesquisar-e-visualizar-itens)
 
+---
 
 ## 🧑‍💻 Usuário  
 
 ### 🔑 Login  
 
-Para acessar o aplicativo, você precisa ter uma conta previamente criada. Caso ainda não tenha uma, clique em **"Realize o seu cadastro"**, e você será redirecionado para a página de [cadastro](#📝-cadastro).  
+Para acessar o aplicativo, você precisa ter uma conta previamente criada. Caso ainda não tenha uma, clique em **"Realize o seu cadastro"**, e você será redirecionado para a página de [cadastro](#cadastro).  
 
 Além do login tradicional, você também pode entrar utilizando uma conta do **Google**. Para isso, basta clicar em **"Login com Google"**, e seguir as instruções para autenticação.  
 
