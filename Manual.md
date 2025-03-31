@@ -4,7 +4,6 @@ Bem-vindo ao manual de uso do nosso APP! Este guia foi elaborado para fornecer u
 
 Este manual está dividido em seções intuitivas, abordando cada área do APP de maneira clara e objetiva, com ilustrações e instruções passo a passo. Se você está iniciando no APP ou precisa de ajuda para realizar alguma tarefa específica, este guia será o seu melhor companheiro.
 
----
 
 ## 🧑‍💻 Usuário  
 
