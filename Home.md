@@ -33,7 +33,7 @@ Este projeto foi desenvolvido com as seguintes tecnologias:
 
 Para saber mais sobre o funcionamento da aplicação, acesse o manual completo:  
 
-📘 [Manual do Usuário](./Manual.md)
+📘 [Manual do Usuário](https://github.com/stiuff-mobile-devs/inventoryplatform/wiki/Manual)
 
 
 # 👥 Nossa Equipe
