@@ -67,7 +67,7 @@ Na tela de inventários, você poderá:
 
 ---
 
-### ➕ Inserir um item  
+### ➕ Criar Inventário 
 
 Para adicionar um novo item ao inventário:  
 
@@ -87,7 +87,7 @@ Para adicionar um novo item ao inventário:
 
 ---
 
-### 🔍 Pesquisar e visualizar itens  
+### 🔍 Pesquisar e visualizar Inventário 
 
 - **Pesquisar**: Use a barra de pesquisa para encontrar itens pelo **título**.  
 - **Visualizar detalhes**: Clique em um item para abrir um modal com suas informações completas.  
@@ -95,4 +95,33 @@ Para adicionar um novo item ao inventário:
 <div>
 <img src="./imgs/inventario-com-item.jpeg" width=200 alt="Inventário com itens">
 <img src="./imgs/detalhes-item-inventario.jpeg" width=200 alt="Detalhes do item">
+</div>  
+
+### ➕ Adicionar Material
+
+Para adicionar um novo material a um inventário, siga os passos abaixo:
+
+1. Acesse o **inventário desejado**.
+2. Clique no botão **"+"** para iniciar a adição de um novo material.
+3. Será exibida uma opção perguntando se deseja **utilizar a câmera para escanear uma tag**:
+   - Se **sim**, você será redirecionado para a câmera do dispositivo.
+   - Se **não**, poderá **inserir a tag manualmente**.
+
+4. Em seguida, preencha os campos obrigatórios:
+   - **Tag**  
+   - **Nome do material**  
+   - **Descrição**  
+   - **Localização**  
+   - **Observações**
+
+5. (Opcional) Você pode **adicionar imagens** ao material para facilitar a identificação visual.
+
+6. Após preencher todas as informações, clique em **"Salvar"** para concluir o cadastro do material.
+
+<div>
+<img src="./imgs/add-inv-1.jpeg" width=150 alt="Inventário com itens">
+<img src="./imgs/add-inv-2.jpeg" width=150 alt="Inventário com itens">
+<img src="./imgs/add-inv-3.jpeg" width=150 alt="Inventário com itens">
+<img src="./imgs/add-inv-4.jpeg" width=150 alt="Inventário com itens">
+<img src="./imgs/add-inv-5.jpeg" width=150 alt="Inventário com itens">
 </div>  
